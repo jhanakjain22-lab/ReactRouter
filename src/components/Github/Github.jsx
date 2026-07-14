@@ -32,7 +32,7 @@ function Github() {
   const [data, setData] = useState({});
 
   useEffect(() => {
-    fetch("https://api.github.com/users/hiteshchoudhary")
+    fetch("GET https://api.github.com/repos/microsoft/vscode")
       .then((response) => response.json())
       .then((data) => {
         setData(data);
